@@ -1,0 +1,16 @@
+{
+    "premade": [
+        {
+            "origin": "Alangilan",
+            "destination": "SM City Batangas",
+            "description": "Take the jeep bound to Alangilan (Yellow) and get off at Don Ramos, hail a jeep bound to Capitolio-Hospital-SM (White) and drop off at SM. "
+        }
+    ],
+    "custom": [
+        {
+            "origin": "Batangas Grand Terminal",
+            "destination": "Port of Batangas/Pier",
+            "description": "Walk for 5 minutes and cross Diversion Road using the overpass, then continue straight for about 80 meters toward Wendy\u2019s, near Wendy\u2019s and Conti\u2019s. From there, ride a red Batangas\u2013Balete jeepney at the Wendy\u2019s Diversion loading area and get off at Mang Inasal along P. Zamora Street, which takes around 15 minutes. Next, walk for about 2 minutes or 75 meters toward the corner of P. Gomez Street and Rizal Avenue near RCBC Rizal Avenue. Finally, ride a yellow Batangas\u2013Sta. Clara/Pier jeepney from RCBC Rizal Avenue and get off at the Port of Batangas after approximately 17 minutes."
+        }
+    ]
+}
